@@ -15,5 +15,4 @@ Linux commands
 * conv=noerror: whilst imaging stops copying the disk if any errors should appear
 * sync: fills in any destroyed parts of the disk with zeroes
 * sha: command to calculate hashes of disks
-* 
-* 
+* fdisk: command used to create a disk partition
